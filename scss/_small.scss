@@ -15,6 +15,10 @@ html {
 
 body {
     font-family: $defaultFont;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
 }
 
 header {
@@ -82,7 +86,7 @@ nav {
 #pageWrapper {
     position: relative; // stops slide to see menu items
     overflow-x: hidden; // stops extra space to the right of nav
-    height: 100vw;
+    flex: 1; // takes up remaining space, pushing footer to bottom
 }
 
 h1 {
